@@ -1,0 +1,124 @@
+/* BookList.css */
+.booklist-container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tab-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+
+.tab-button {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tab-button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #007bff;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.book-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #eee;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.status-badge {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.in-stock { color: #28a745; }
+.out-of-stock { color: #dc3545; }
+
+.btn {
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-delete { background-color: #dc3545; }
+.btn-borrow { background-color: #007bff; }
+.btn-disabled { background-color: #ccc; cursor: not-allowed; }
+
+.return-panel {
+    padding: 30px;
+    border: 1px solid #17a2b8;
+    border-radius: 12px;
+    background-color: #f0f9fa;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.add-book-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-section h3 {
+    margin-top: 0;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Mobil cihazlar için grid yapısını tek sütuna düşürür */
+@media (max-width: 600px) {
+    .input-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.shelf-box {
+    background-color: #f1f8ff;
+    border: 1px dashed #3498db;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.shelf-badge {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2980b9;
+    letter-spacing: 1px;
+}
